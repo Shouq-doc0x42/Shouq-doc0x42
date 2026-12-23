@@ -1,4 +1,4 @@
-<img src="readme-banner.png" width="100%" alt="Green hill under a blue sky with clouds">
+<img src="github-banner.png" width="100%" alt="Shouq Althubaiti, DFIR and AI Security. Pixel-art hills with a drone scanning the ground.">
 
 # Hi, I'm Shouq 👩🏻‍💻
 
