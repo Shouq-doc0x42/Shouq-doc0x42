@@ -92,12 +92,6 @@ Still on my list: HTB CJCA, HTB CPTS and AWS Cloud Practitioner.
 
 ---
 
-## 🪼My Treasure
-If you interested in buying my Cornell notes and many more, visit the link below:
-[https://pookieacademia.gumroad.com/](https://pookieacademia.gumroad.com/subscribe)
-
----
-
 ## 📊 GitHub Stats
 <p align = "center">
   
