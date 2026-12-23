@@ -60,10 +60,20 @@
 ---
 
 ## 📂 Featured Projects
-- https://github.com/Shouq-doc0x42/PookieTrace
-- https://github.com/Shouq-doc0x42/ExifMeow
-- https://github.com/Shouq-doc0x42/PawTrace
-- https://github.com/Shouq-doc0x42/MeowStimulator
+
+**Code on GitHub**
+- [Noriben Visualizer](https://github.com/Shouq-doc0x42/noriben-visualizer): turns Noriben sandbox output into a process tree, MITRE ATT&CK findings and IOCs
+- [C2 Domain Detector](https://github.com/Shouq-doc0x42/c2-domain-detector): scores domains in network logs for signs of C2 traffic and explains each score
+- [PookieTrace](https://github.com/Shouq-doc0x42/PookieTrace)
+- [ExifMeow](https://github.com/Shouq-doc0x42/ExifMeow)
+- [PawTrace](https://github.com/Shouq-doc0x42/PawTrace)
+- [MeowStimulator](https://github.com/Shouq-doc0x42/MeowStimulator)
+
+**Case studies in my [portfolio](https://shouq-doc0x42.github.io/portfolio/)**
+- [AMAN-AI](https://shouq-doc0x42.github.io/portfolio/#project-aman-ai): Wazuh detection pack for AI systems
+- [SceneMind](https://shouq-doc0x42.github.io/portfolio/#project-scenemind): forensic analysis platform (team project)
+- [HUDHUD](https://shouq-doc0x42.github.io/portfolio/#project-hudhud): drone flight-log forensics
+
 ---
 
 ## 🎯 Roadmap
