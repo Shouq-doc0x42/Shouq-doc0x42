@@ -1,20 +1,53 @@
-<!-- Profile Banner (optional - replace with your own banner image) -->
+# Hi, I'm Shouq 👩🏻‍💻
 
-# 👩🏻‍💻 Shouq Althubaiti | Cybersecurity & Forensic Computing (CSFC)
-🎓 Graduate student at University of Prince Mugrin (UPM)  
-🔒 Future Cybersecurity Specialist | 🕵️ Digital Forensics Enthusiast  
-🐾 Sidekick: Prince Pookie, my fluffy cyber-guardian cat  
+I work in digital forensics and incident response, and lately a lot of my time goes into AI security: how AI systems get attacked, and what evidence is left behind when they do.
 
----
+I'm based in Riyadh. This year I've been a trainer assistant at Tuwaiq Academy's Cybercrime and Advanced Digital Forensics bootcamp, helping trainees through the labs and keeping the lab machines running. I sat in the same bootcamp as a trainee a few months earlier, so I know which labs hurt.
 
-## 🛡️ About Me
-- 💻 Majoring in **Cybersecurity & Forensic Computing** 
-- 📚 Goal: Build a portfolio that combines **defense, investigation, and research**  
-- 🧩 Interests: Red/Blue team labs, network forensics, forensic analysis, and mobile forensic  
+Before that I studied Cybersecurity and Forensic Computing at the University of Prince Mugrin (class of 2026) and spent a summer at the Criminal Evidence Department in Medina, where I learned how much a case depends on careful documentation.
+
+📎 [Portfolio](https://shouq-doc0x42.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/shouq-althubaiti) · [E-mail](mailto:Shouq.althubaiti@gmail.com)
 
 ---
 
-## ⚒️ Skills & Tools
+## 🔍 What I'm into
+
+- Pulling evidence out of phones, smartwatches and drones
+- Taking malware apart and turning what I find into detections
+- Prompt injection, unsafe models and other ways AI systems go wrong
+- Building small tools when the existing ones don't fit
+
+---
+
+## 📂 Featured Projects
+
+**Code on GitHub**
+- [Noriben Visualizer](https://github.com/Shouq-doc0x42/noriben-visualizer): turns Noriben sandbox output into a process tree, MITRE ATT&CK findings and IOCs
+- [C2 Domain Detector](https://github.com/Shouq-doc0x42/c2-domain-detector): scores domains in network logs for signs of C2 traffic and explains each score
+- [PookieTrace](https://github.com/Shouq-doc0x42/PookieTrace)
+- [ExifMeow](https://github.com/Shouq-doc0x42/ExifMeow)
+- [PawTrace](https://github.com/Shouq-doc0x42/PawTrace)
+- [MeowStimulator](https://github.com/Shouq-doc0x42/MeowStimulator)
+
+**Case studies in my [portfolio](https://shouq-doc0x42.github.io/portfolio/)**
+- [AMAN-AI](https://shouq-doc0x42.github.io/portfolio/#project-aman-ai): Wazuh detection pack for AI systems
+- [SceneMind](https://shouq-doc0x42.github.io/portfolio/#project-scenemind): forensic analysis platform (team project)
+- [HUDHUD](https://shouq-doc0x42.github.io/portfolio/#project-hudhud): drone flight-log forensics
+
+---
+
+## 🏅 Certifications
+
+- eCDFP, Certified Digital Forensics Professional (INE Security)
+- CLLMSE and CLLMSP, LLM security expert and professional (Red Team Leaders)
+- CHTAP, Certified Human Trafficking Awareness Professional (Red Team Leaders)
+- Building Transformer-Based NLP Applications (NVIDIA)
+
+Still on my list: HTB CJCA, HTB CPTS and AWS Cloud Practitioner.
+
+---
+
+## ⚒️ Tools I reach for
 <p align = "left">
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" height="45"/> 
 
@@ -46,7 +79,7 @@
 
 <img src="https://img.icons8.com/?size=256&id=38792&format=png" width="45" height="45"/>
 
-<img src="https://www.wireshark.org/_astro/wireshark-logo-big.CkRjSOaC_vkreH.png" width="45" height="45"/>
+<img src="https://shouq-doc0x42.github.io/portfolio/tools-wireshark.png" width="45" height="45"/>
 
 <img src="https://img.informer.com/icons/png/128/3555/3555359.png" width="45" height="45"/>
 
@@ -56,32 +89,6 @@
 
 <img src="https://images.seeklogo.com/logo-png/59/1/ollama-logo-png_seeklogo-593420.png" width="45" height="45"/>
 </p>
-
----
-
-## 📂 Featured Projects
-
-**Code on GitHub**
-- [Noriben Visualizer](https://github.com/Shouq-doc0x42/noriben-visualizer): turns Noriben sandbox output into a process tree, MITRE ATT&CK findings and IOCs
-- [C2 Domain Detector](https://github.com/Shouq-doc0x42/c2-domain-detector): scores domains in network logs for signs of C2 traffic and explains each score
-- [PookieTrace](https://github.com/Shouq-doc0x42/PookieTrace)
-- [ExifMeow](https://github.com/Shouq-doc0x42/ExifMeow)
-- [PawTrace](https://github.com/Shouq-doc0x42/PawTrace)
-- [MeowStimulator](https://github.com/Shouq-doc0x42/MeowStimulator)
-
-**Case studies in my [portfolio](https://shouq-doc0x42.github.io/portfolio/)**
-- [AMAN-AI](https://shouq-doc0x42.github.io/portfolio/#project-aman-ai): Wazuh detection pack for AI systems
-- [SceneMind](https://shouq-doc0x42.github.io/portfolio/#project-scenemind): forensic analysis platform (team project)
-- [HUDHUD](https://shouq-doc0x42.github.io/portfolio/#project-hudhud): drone flight-log forensics
-
----
-
-## 🎯 Roadmap
-- 🏅 **Certifications Roadmap**:
-  - HTB Certified Junior Cybersecurity Associate (planned)
-  - HTB Certified Penetration Testing Specialist (planned)
-  - AWS Cloud Practitioner (planned)
-  - Digital Forensics certification (future goal)
 
 ---
 
