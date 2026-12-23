@@ -1,3 +1,5 @@
+<img src="readme-banner.png" width="100%" alt="Green hill under a blue sky with clouds">
+
 # Hi, I'm Shouq 👩🏻‍💻
 
 I work in digital forensics and incident response, and lately a lot of my time goes into AI security: how AI systems get attacked, and what evidence is left behind when they do.
